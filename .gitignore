@@ -23,6 +23,7 @@
 # misc
 .DS_Store
 *.pem
+StageDraft_Technical_Specification.md
 
 # debug
 npm-debug.log*
